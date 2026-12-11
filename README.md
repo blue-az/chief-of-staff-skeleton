@@ -14,6 +14,7 @@ A generic starter kit for a human-led coordination workspace. It helps a coordin
 - `DECISION_RECORD.template.md` — durable record of an authorized decision.
 - `HANDOFF.template.md` — evidence-aware transfer of context and next action.
 - `ADOPTION_CHECKLIST.md` — setup, privacy, and maintenance steps.
+- `PENINSULA_PATTERN.md` — an optional ISLANDS mnemonic for incremental improvements (with a nod to Vinh Nguyen).
 
 ## Start here
 
