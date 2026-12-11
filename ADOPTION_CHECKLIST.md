@@ -3,10 +3,10 @@
 ## Before use
 
 - [ ] Name the human operator and identify which decisions remain reserved to them.
-- [ ] Assign front owners and state each role's specific authority; avoid implied authority.
+- [ ] Assign workstream owners and state each role's specific authority; avoid implied authority.
 - [ ] Decide whether this workspace is internal, restricted, or public-safe.
 - [ ] Set rules for personal data, credentials, local paths, machine details, and linked records.
-- [ ] Identify each front's owner-maintained source of truth and freshness window.
+- [ ] Identify each workstream's owner-maintained source of truth and freshness window.
 - [ ] Replace placeholders in the dashboard, roster, and templates; remove unused sections.
 - [ ] Define status vocabulary and what counts as verified evidence.
 - [ ] Decide where durable records live and who can review them.
@@ -15,12 +15,12 @@
 ## Operating cadence
 
 - [ ] Review the dashboard at decision points, not on every conversational turn.
-- [ ] Update a front brief when owner, objective, status, blocker, or next decision materially changes.
+- [ ] Update a workstream brief when owner, objective, status, blocker, or next decision materially changes.
 - [ ] Create a work charter before bounded execution or resource use.
 - [ ] Record explicit authorization separately from plans and availability checks.
 - [ ] Preserve failed attempts and diagnostics when they affect decisions.
 - [ ] Hand off only when ownership/context changes or a milestone closes.
-- [ ] Keep technical evidence in its owning front; link rather than duplicate it.
+- [ ] Keep technical evidence in its owning workstream; link rather than duplicate it.
 - [ ] Periodically check for stale links, stale status, and unresolved authority transitions.
 
 ## Before publishing

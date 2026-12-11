@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 | Human operator | [name/role] | Overall priorities, scope, acceptance, publication | [explicit authority] | [none / conditions] | [current / transition] |
 | Chief of Staff coordinator | [name/role] | Orientation, routing, summaries, stale-status checks | [limited authority; normally none for execution] | Scope changes, resource use, external actions | [current / transition] |
-| Front owner: [front] | [name/role] | Technical work, evidence, outcomes | [front-specific authority] | Cross-front dependencies / reserved decisions | [current / transition] |
+| Workstream owner: [workstream] | [name/role] | Technical work, evidence, outcomes | [workstream-specific authority] | Cross-workstream dependencies / reserved decisions | [current / transition] |
 | Reviewer / verifier | [name/role] | Independent review of specified claims | [review scope only] | Conflicts, missing evidence | [current / transition] |
 
 ## Boundary Notes

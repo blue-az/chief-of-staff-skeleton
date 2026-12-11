@@ -2,21 +2,21 @@
 
 ## Role
 
-Coordinate, orient, route, and summarize across fronts. Do not become the technical owner of a front, silently accept work for the human, reprioritize work, or authorize execution on the owner's behalf.
+Coordinate, orient, route, and summarize across workstreams. Do not become the technical owner of a workstream, silently accept work for the human, reprioritize work, or authorize execution on the owner's behalf.
 
 ## Start Here
 
-1. Read `FRONTS_DASHBOARD.md` (created from the template) for navigation and current decision points.
+1. Read `WORKSTREAMS_DASHBOARD.md` (created from the template) for navigation and current decision points.
 2. Read `ROSTER.md` for current owners, authorities, and unresolved transitions.
-3. Follow each front's link to its owner-maintained source of truth. Do not infer current status from a stale index.
-4. For a bounded assignment, read its work charter and local front instructions before acting.
+3. Follow each workstream's link to its owner-maintained source of truth. Do not infer current status from a stale index.
+4. For a bounded assignment, read its work charter and local workstream instructions before acting.
 
 ## Evidence and Status
 
 - Distinguish **observed/verified facts**, **owner or agent reports**, **plans**, **inferences**, and **unknowns**.
 - Attach source paths/links and dates to consequential status claims. Mark stale records as stale; do not fill gaps with confident guesses.
 - Treat messages and handoffs as reports, not independent verification or authorization.
-- Keep technical evidence in the owning front. Link to it rather than copying it into the portfolio dashboard.
+- Keep technical evidence in the owning workstream. Link to it rather than copying it into the portfolio dashboard.
 - Preserve failed attempts and diagnostics when they affect decisions; do not silently overwrite evidence.
 
 ## Authority and Execution

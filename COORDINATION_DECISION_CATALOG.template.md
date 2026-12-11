@@ -22,7 +22,7 @@ Unknown, stale, ambiguous, or malformed inputs fail closed to `HOLD` or `ABORT`,
 |---|---|---|---|
 | **Status classification** | Source kind, source timestamp, owner, primary artifact link/hash, verifier/method, freshness policy | Keep verified fact, owner report, plan, inference, unknown, and stale distinct. A report without primary evidence stays a report. Missing/stale source never becomes verified by repetition. | Classification, freshness, provenance, unresolved gaps |
 | **Action authorization** | Action type, exact target/version, human decision, scope/bounds, protected assets, required preflight, stop conditions | Allow only if explicit task-specific approval covers this exact action and all preconditions pass. Availability is not approval. Mismatch or stale preflight aborts. | `ALLOW`, `HOLD`, or `ABORT`, plus reasons and scope hash/reference |
-| **Ownership routing** | Decision/action type, current roster, charter, reserved authorities | Route technical decisions to the front owner and reserved approvals to the operator. If authority is missing or ambiguous, escalate; do not infer it from a title. | Accountable next owner, required approver, escalation path |
+| **Ownership routing** | Decision/action type, current roster, charter, reserved authorities | Route technical decisions to the workstream owner and reserved approvals to the operator. If authority is missing or ambiguous, escalate; do not infer it from a title. | Accountable next owner, required approver, escalation path |
 | **Claim/evidence sufficiency** | Narrow claim, claim type, required artifacts, hashes, verification method, verifier identity/policy | Evidence must meet the claim's gate. A successful process step proves only that step. Same-identity verification remains advisory where policy requires independent review. | Open, supported, advisory, rejected, or verified state; explicit claim limits |
 | **Portfolio rollup** | Current owner records, classifications, freshness window, dependencies | Summarize without upgrading reports to facts. Keep blocked, unknown, and stale visible; do not infer “on track” from silence. | Short status, caveat, next decision/action, last checked |
 | **Publication gate** | Exact file set, full-history scan, data classification, links, license, human approval | Publish only an approved public-safe snapshot with a compatible license. Current-tree cleanliness alone is insufficient; check history and linked destinations. | `ALLOW`, `HOLD`, or `ABORT`, with files/risks requiring review |
@@ -53,7 +53,7 @@ Adapt these as table-driven tests for the adopter's policy:
 5. Owner says “tests passed” but the log is missing → classify as **owner report**, not verified.
 6. Artifact exists but its digest differs from the recorded manifest → evidence gate fails.
 7. The same identity authors and verifies a claim under a policy requiring independent review → record **advisory**, not independent verification.
-8. A front's source is beyond its freshness window → show **stale/unknown**, not “on track.”
+8. A workstream's source is beyond its freshness window → show **stale/unknown**, not “on track.”
 9. A publication candidate includes an internal path or an unreviewed history/link → **HOLD** publication.
 
 ## Adoption worksheet

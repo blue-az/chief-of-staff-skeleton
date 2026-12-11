@@ -4,7 +4,7 @@
 **Decision-maker:** [human operator / authorized role]
 **Recorded by:** [person/role]
 **Date/time:** [timestamp with timezone]
-**Related task/front:** [link]
+**Related task/workstream:** [link]
 **Status:** [proposed / approved / rejected / deferred / superseded]
 
 ## Decision

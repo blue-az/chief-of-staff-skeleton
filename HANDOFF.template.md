@@ -1,7 +1,7 @@
 # Handoff: [from] → [to]
 
 **Date/time:** [timestamp and timezone]
-**Related front/task:** [link]
+**Related workstream/task:** [link]
 **Prepared by:** [role/person]
 **Receiving owner:** [role/person]
 

@@ -1,4 +1,4 @@
-# Front Brief: [Front name]
+# Workstream Brief: [Workstream name]
 
 **Accountable owner:** [owner]
 **Status:** [new / active / blocked / monitoring / paused / closed]
@@ -8,13 +8,13 @@
 
 ## Objective
 
-[Outcome this front is responsible for. Keep it separate from implementation method.]
+[Outcome this workstream is responsible for. Keep it separate from implementation method.]
 
 ## Scope and Non-goals
 
 - **In scope:** [bounded outcomes]
 - **Out of scope:** [explicit exclusions]
-- **Dependencies:** [owners/fronts/resources]
+- **Dependencies:** [owners/workstreams/resources]
 
 ## Acceptance and Evidence
 
