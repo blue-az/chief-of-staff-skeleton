@@ -15,6 +15,7 @@ A generic starter kit for a human-led coordination workspace. It helps a coordin
 - `HANDOFF.template.md` — evidence-aware transfer of context and next action.
 - `ADOPTION_CHECKLIST.md` — setup, privacy, and maintenance steps.
 - `PENINSULA_PATTERN.md` — an optional ISLANDS mnemonic for incremental improvements (with a nod to Vinh Nguyen).
+- `COORDINATION_DECISION_CATALOG.template.md` — concrete decision islands, bridge contracts, and example policy tests for the coordinator workflow.
 
 ## Start here
 
